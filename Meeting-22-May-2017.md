@@ -1,8 +1,8 @@
-##Abhineet:
+## Abhineet:
 
 * Lookup drone datasets
 * Run MDP tracker on datasets
 
-##Nhat:
+## Nhat:
 
 * Generate detections on datasets
