@@ -1,0 +1,1 @@
+![](https://github.com/abhineet123/Deep-Learning-for-Tracking-and-Detection/blob/master/Meetings/20170706_115618.jpg)
